@@ -30,12 +30,12 @@
 
 
 ### WidgetApi updates ###
-	* need to rename WidgetApi or OK as is?
-	* currently have the /Factory output url which returns one or many widgets, we need
-	  a /Single (or /App?) url which would return a single widget in the OFF
-		standard
+
+* need to rename WidgetApi or OK as is?
+* currently have the /Factory output url which returns one or many widgets, we need a /Single (or /App?) url which would return a single widget in the OFF standard
 
 ### app store ###
-	* provide feed of available apps
-	* container reads feed to list available apps
-	* select/add app to page
+
+* provide feed of available apps
+* container reads feed to list available apps
+* select/add app to page
