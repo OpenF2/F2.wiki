@@ -44,6 +44,7 @@
 
 * Determine means for Container to authenticate Apps (OpenID, OAuth, etc)
 * Pros/Cons of SAML
+* Can we use SAML for javascript requests?
 
 ## Legal ##
 
