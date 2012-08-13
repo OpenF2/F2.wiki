@@ -2,12 +2,12 @@
 
 ### Apps ###
 
-* utilize F2.guid to generate unique IDs for apps on page
-* pass 'instanceId' in appContext
-* 'instanceId' should be placed directly on an app's outermost html element
-* update container wrapper to have chrome
+* ~~utilize F2.guid to generate unique IDs for apps on page~~
+* ~~pass 'instanceId' in appContext~~
+* ~~'instanceId' should be placed directly on an app's outermost html element~~
+* ~~update container wrapper to have chrome~~
     * expand/collapse
-    * close/remove
+    * ~~close/remove~~
     * enlarge/maximize
 
 ### Containers ###
