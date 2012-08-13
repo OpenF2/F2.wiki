@@ -1,5 +1,4 @@
 
-
 ## Code
 * utilize OpenFin.guid to generate unique IDs for apps on page
 * pass 'instanceId' in appContext
@@ -10,29 +9,29 @@
     * close/remove
     * enlarge/maximize
 
-* container(s)
-		- add/remove app
-		- drag/drop, remember app locations per user
-		- new config options
-			- toolbar on/off
-				- expand/collapse on/off
-				x close/remove on/off
-				- drag/drop on/off
-				- enlarge on/off
-		- events
-			- expand/collapse
-			- maximize/minimize
-			- list of symbols
-		- create single-app Container
-		- create container width fixed-placement/no chrome apps
+* **container(s)**
+	* add/remove app
+	* drag/drop, remember app locations per user
+	* new config options
+		* toolbar on/off
+			* expand/collapse on/off
+			x close/remove on/off
+			* drag/drop on/off
+			* enlarge on/off
+	* events
+		* expand/collapse
+		* maximize/minimize
+		* list of symbols
+	* create single*app Container
+	* create container width fixed*placement/no chrome apps
 
-	- WidgetApi updates
-		- need to rename WidgetApi or OK as is?
-		- currently have the /Factory output url which returns one or many widgets, we need
-		  a /Single (or /App?) url which would return a single widget in the OFF
-			standard
-		
-	- app store
-		- provide feed of available apps
-		- container reads feed to list available apps
-		- select/add app to page
+* WidgetApi updates
+	* need to rename WidgetApi or OK as is?
+	* currently have the /Factory output url which returns one or many widgets, we need
+	  a /Single (or /App?) url which would return a single widget in the OFF
+		standard
+
+* app store
+	* provide feed of available apps
+	* container reads feed to list available apps
+	* select/add app to page
