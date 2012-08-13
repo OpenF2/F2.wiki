@@ -43,6 +43,7 @@
 ## SSO ##
 
 * Determine means for Container to authenticate Apps (OpenID, OAuth, etc)
+* Pros/Cons of SAML
 
 ## Legal ##
 
