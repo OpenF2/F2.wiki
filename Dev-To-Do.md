@@ -1,4 +1,4 @@
-## Code
+## Code ##
 
 ### Apps ###
 
@@ -39,3 +39,13 @@
 * provide feed of available apps
 * container reads feed to list available apps
 * select/add app to page
+
+## SSO ##
+
+* Determine means for Container to authenticate Apps (OpenID, OAuth, etc)
+
+## Legal ##
+
+* Determine patentable items (awaiting Markit Legal)
+* Review licenses of 3rd party software being used
+* Choose open source license for F2
