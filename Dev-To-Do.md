@@ -9,6 +9,10 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ## Code ##
 
+* Write script to combine third-party libs and f2.js into single download
+* Split f2.js into separate modules
+* Attempt to switch to YUIDoc as it should document the module pattern better than jsdoc
+
 ### Apps ###
 
 * ~~utilize F2.guid to generate unique IDs for apps on page~~
@@ -47,12 +51,6 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 * need to rename WidgetApi or OK as is?
 * currently have the /Factory output url which returns one or many widgets, we need a /Single (or /App?) url which would return a single widget in the OFF standard
-
-### app store ###
-
-* provide feed of available apps
-* container reads feed to list available apps
-* select/add app to page
 
 ## SSO ##
 
