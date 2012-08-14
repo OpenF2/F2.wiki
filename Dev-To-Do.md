@@ -1,3 +1,12 @@
+## Project Tracking ##
+
+Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) site for more goodies. This is just technology-related to-dos and is rough around the edges.
+
+## Spec ##
+
+* Update content on How to Build an App based on Brian's work
+* Start MD conversion, auto-build
+
 ## Code ##
 
 ### Apps ###
