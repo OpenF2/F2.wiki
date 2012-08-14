@@ -21,18 +21,23 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ### Containers ###
 
-* add/remove app
+* add/~~remove~~ app
 * drag/drop, remember app locations per user
 * new config options
-	* toolbar on/off
-		* expand/collapse on/off
-		x close/remove on/off
-		* drag/drop on/off
-		* enlarge on/off
+    * expand/collapse on/off
+    * ~~close/remove on/off~~
+    * drag/drop on/off
+    * enlarge on/off
 * events
-	* expand/collapse
-	* maximize/minimize
-	* list of symbols
+    * expand/collapse
+    * maximize/minimize
+    * list of symbols
+* ui
+    * show/hide loader
+    * dialogs
+        * create(option)
+        * alert
+        * confirm
 * create single*app Container
 * create container width fixed*placement/no chrome apps
 
