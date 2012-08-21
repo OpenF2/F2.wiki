@@ -9,9 +9,9 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ## Code ##
 
-* Write script to combine third-party libs and f2.js into single download
-* Split f2.js into separate modules
-* Attempt to switch to YUIDoc as it should document the module pattern better than jsdoc
+* ~~Write script to combine third-party libs and f2.js into single download~~
+* ~~Split f2.js into separate modules~~
+* ~~Attempt to switch to YUIDoc as it should document the module pattern better than jsdoc~~
 
 ### Apps ###
 
@@ -44,8 +44,27 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
         * confirm
 * create single*app Container
 * create container width fixed*placement/no chrome apps
+* enable "bundled requests" which allow for multiple apps to be loaded with a single request to the server, similar to how WidgetApi currently allows apps to be loaded
+    * App syntax might change from just allowing a single "url" property to allowing:
 
+        `{ url:"", urlParameters:"", enableBundledRequests:true }`
 
+    * WidgetApi currently allows Urls of the format:
+
+        `?params=[{Id:"Widget1"}, {Id:"Widget2"}]`
+
+    * F2 Url formats could be:
+
+        `?params=[{params:app1.urlParameters, app:app1}, {params:app2.urlParameters, app:app2}]`
+        `?n=2&app1={params:app1.urlParameters, app:app1}&app2={params.urlParameters, app:app2}]`
+
+    * WidgetApi currently outputs:
+
+        `{ Scripts:[], Styles:[], InlineScripts:[], Widgets:[ { Id:"", Html:"" } ] }`
+
+    * F2 output could be:
+
+        `{ Scripts:[], Styles:[], InlineScripts:[], Apps:[ { AppId:"", Html:"" } ] }`
 
 ### WidgetApi updates ###
 
