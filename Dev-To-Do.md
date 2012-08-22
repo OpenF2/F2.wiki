@@ -5,7 +5,7 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 ## Spec ##
 
 * Update content on How to Build an App based on Brian's work
-* Start MD conversion, auto-build
+* ~~Start MD conversion, auto-build~~
 
 ## Code ##
 
@@ -26,7 +26,7 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 ### Containers ###
 
 * add/~~remove~~ app
-* drag/drop, remember app locations per user
+* drag/drop, remember app locations per user - **NOT FOR PHASE 1**
 * new config options
     * expand/collapse on/off
     * ~~close/remove on/off~~
@@ -42,8 +42,8 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
         * create(option)
         * alert
         * confirm
-* create single*app Container
-* create container width fixed*placement/no chrome apps
+* create single app Container
+* create container width fixed placement/no chrome apps
 * enable "bundled requests" which allow for multiple apps to be loaded with a single request to the server, similar to how WidgetApi currently allows apps to be loaded
     * App syntax might change from just allowing a single "url" property to allowing:
 
@@ -68,18 +68,19 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ### WidgetApi updates ###
 
-* need to rename WidgetApi or OK as is?
-* currently have the /Factory output url which returns one or many widgets, we need a /Single (or /App?) url which would return a single widget in the OFF standard
+* need to rename WidgetApi or OK as is? **Keep as-is for now**
+* currently have the /Factory output url which returns one or many widgets, we need a /Single (or /App?) url which would return a single widget in the F2 standard 
+    * It'd be great to have /App so "it fits"
 
 ## SSO ##
 
 * Determine means for Container to authenticate Apps (OpenID, OAuth, etc)
 * Pros/Cons of SAML
-    * Can we use SAML for javascript requests?
+    * Can we use SAML for javascript requests? **No**
 * David R. to look into [OpenID Connect](http://openid.net/specs/openid-connect-basic-1_0.html)
 
 ## Legal ##
 
-* Determine patentable items (awaiting Markit Legal)
+* Determine patentable items (awaiting Markit Legal)...unlikely.
 * Review licenses of 3rd party software being used
 * Choose open source license for F2
