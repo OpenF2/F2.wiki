@@ -32,6 +32,7 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
     * ~~close/remove on/off~~
     * drag/drop on/off
     * enlarge on/off
+    * asynchronous and synchronous script loading option
 * events
     * expand/collapse
     * maximize/minimize
