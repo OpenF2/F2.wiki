@@ -12,6 +12,7 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 * ~~Write script to combine third-party libs and f2.js into single download~~
 * ~~Split f2.js into separate modules~~
 * ~~Attempt to switch to YUIDoc as it should document the module pattern better than jsdoc~~
+* EventEmitter - override .OnAny() with $.noop
 
 ### Apps ###
 
