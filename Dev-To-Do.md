@@ -2,6 +2,26 @@
 
 Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) site for more goodies. This is just technology-related to-dos and is rough around the edges.
 
+## Sites
+
+* Marketing site
+    * New SVN repo for MVC site
+    * New ACC domain for openf2.com
+    * Certificate?
+    * Website info...marketer is "F2"
+    * InSite
+    * CNAME docs, QA domain for docs
+    * APIs
+        * Quote, chart, etc - copy from dev.markitondemand
+        * Data entitlements with DS
+* Registration
+    * This has to happen...Michael to send out ideas
+    * App ID generation
+    * SQL help for QID (charlie, jeremy b)
+    * Login??
+* DESIGN to finish
+
+
 ## Spec ##
 
 * Update content on How to Build an App based on Brian's work
