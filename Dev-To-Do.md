@@ -32,7 +32,7 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 * ~~Write script to combine third-party libs and f2.js into single download~~
 * ~~Split f2.js into separate modules~~
 * ~~Attempt to switch to YUIDoc as it should document the module pattern better than jsdoc~~
-* EventEmitter - override .OnAny() with $.noop
+* ~~EventEmitter - override .OnAny() with $.noop~~
 
 ### Apps ###
 
@@ -40,23 +40,18 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 * ~~pass 'instanceId' in appContext~~
 * ~~'instanceId' should be placed directly on an app's outermost html element~~
 * ~~update container wrapper to have chrome~~
-    * expand/collapse
+    * ~~expand/collapse~~ **Handled by Container Provider**
     * ~~close/remove~~
-    * enlarge/maximize
+    * ~~enlarge/maximize~~ **Handled by Container Provider**
 
 ### Containers ###
 
 * add/~~remove~~ app
+    * need registration site open so that we can serve up apps via API
 * drag/drop, remember app locations per user - **NOT FOR PHASE 1**
-* new config options
-    * expand/collapse on/off
-    * ~~close/remove on/off~~
-    * drag/drop on/off
-    * enlarge on/off
-    * asynchronous and synchronous script loading option
 * events
-    * expand/collapse
-    * maximize/minimize
+    * ~~expand/collapse~~
+    * ~~maximize/minimize~~ **Will be handled by WIDTH_CHANGE events**
     * list of symbols
 * ui
     * show/hide loader
@@ -66,33 +61,33 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
         * confirm
 * create single app Container
 * create container width fixed placement/no chrome apps
-* enable "bundled requests" which allow for multiple apps to be loaded with a single request to the server, similar to how WidgetApi currently allows apps to be loaded
-    * App syntax might change from just allowing a single "url" property to allowing:
+* ~~enable "bundled requests" which allow for multiple apps to be loaded with a single request to the server, similar to how WidgetApi currently allows apps to be loaded~~
+    * ~~App syntax might change from just allowing a single "url" property to allowing:~~
 
         `{ url:"", urlParameters:"", enableBundledRequests:true }`
 
-    * WidgetApi currently allows Urls of the format:
+    * ~~WidgetApi currently allows Urls of the format:~~
 
         `?params=[{Id:"Widget1"}, {Id:"Widget2"}]`
 
-    * F2 Url formats could be:
+    * ~~F2 Url formats could be:~~
 
         `?params=[{params:app1.urlParameters, app:app1}, {params:app2.urlParameters, app:app2}]`
         `?n=2&app1={params:app1.urlParameters, app:app1}&app2={params.urlParameters, app:app2}]`
 
-    * WidgetApi currently outputs:
+    * ~~WidgetApi currently outputs:~~
 
         `{ Scripts:[], Styles:[], InlineScripts:[], Widgets:[ { Id:"", Html:"" } ] }`
 
-    * F2 output could be:
+    * ~~F2 output could be:~~
 
         `{ Scripts:[], Styles:[], InlineScripts:[], Apps:[ { AppId:"", Html:"" } ] }`
 
 ### WidgetApi updates ###
 
-* need to rename WidgetApi or OK as is? **Keep as-is for now**
-* currently have the /Factory output url which returns one or many widgets, we need a /Single (or /App?) url which would return a single widget in the F2 standard 
-    * It'd be great to have /App so "it fits"
+* ~~need to rename WidgetApi or OK as is?~~ **Keep as-is for now**
+* ~~currently have the /Factory output url which returns one or many widgets, we need a /Single (or /App?) url which would return a single widget in the F2 standard~~
+    * ~~It'd be great to have /App so "it fits"~~ **went with /F2Apps, but we can change**
 
 ## SSO ##
 
