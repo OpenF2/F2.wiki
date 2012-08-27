@@ -91,13 +91,11 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ## SSO ##
 
+* **SSO is OUT for phase 1**
 * Determine means for Container to authenticate Apps (OpenID, OAuth, etc)
 * Pros/Cons of SAML
-    * Can we use SAML for javascript requests? **No**
 * David R. to look into [OpenID Connect](http://openid.net/specs/openid-connect-basic-1_0.html)
 
 ## Legal ##
 
-* Determine patentable items (awaiting Markit Legal)...unlikely.
-* Review licenses of 3rd party software being used
-* Choose open source license for F2
+* Use the MIT license and include this our code as required. [MIT](http://opensource.org/licenses/mit-license.php)
