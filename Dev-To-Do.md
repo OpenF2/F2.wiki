@@ -49,6 +49,7 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 * App Class
 
 `
+
 F2.Apps[<AppID>] = (function(){ 
 	
 	App_class = func(){
