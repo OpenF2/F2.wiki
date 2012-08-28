@@ -14,13 +14,23 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
     * APIs
         * Quote, chart, etc - copy from dev.markitondemand
         * Data entitlements with DS
-* Registration
-    * This has to happen...Michael to send out ideas
-    * App ID generation
-    * SQL help for QID (charlie, jeremy b)
-    * Login??
-* DESIGN to finish
+* DESIGN
+    * F2 logo
+    * F2 marketing site
+    * F2 docs site
 
+## Register ##
+
+* Enter email address
+* Web sends confirmation email to user
+* User clicks link back to MOD site to generate ID
+* QID
+    * Takes APPID and Email address, fails if ID exists
+* Data goes in Customer
+    * Make some extra tables for more data
+    * We will have new CustNums for Develoer Center
+    * App ID, CustNum, Developer Email (App Name, App Status, description, thumbnail)
+* Does DE have an email confirmation system?
 
 ## Spec ##
 
