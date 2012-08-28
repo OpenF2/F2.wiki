@@ -39,6 +39,26 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ## Code ##
 
+### Changes ###
+
+* In App Manifest, replace InstanceID property that's part of Apps with namespace for app
+* F2apps - class is AppId
+* changes to app API
+    * AppAssets => AppManifest
+    * App.URL => App.ManifestUrl
+* App Class
+
+`
+F2.Apps[<AppID>] = (function(){ 
+	
+	App_class = func(){
+
+	}
+
+	return new App_class();
+});
+`
+
 * ~~Write script to combine third-party libs and f2.js into single download~~
 * ~~Split f2.js into separate modules~~
 * ~~Attempt to switch to YUIDoc as it should document the module pattern better than jsdoc~~
