@@ -24,8 +24,10 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 * Enter email address
 * Web sends confirmation email to user
 * User clicks link back to MOD site to generate ID
+* AppId => "com_markit_hub"
 * QID
     * Takes APPID and Email address, fails if ID exists
+    * Table for all the fields
 * Data goes in Customer
     * Make some extra tables for more data
     * We will have new CustNums for Develoer Center
@@ -34,7 +36,7 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ## Spec ##
 
-* Update content on How to Build an App based on Brian's work
+* ~~Update content on How to Build an App based on Brian's work~~
 * ~~Start MD conversion, auto-build~~
 
 ## Code ##
