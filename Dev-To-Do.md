@@ -4,13 +4,16 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ## Sites
 
+* Hub 3
+    * July 15, 2013 -- Bloomberg 2.0, chromium, "OSS", still orange & black, 
+
 * Marketing site
-    * New SVN repo for MVC site
-    * New ACC domain for openf2.com
+    * ~~New SVN repo for MVC site~~
+    * ~~New ACC domain for openf2.com~~
     * Certificate?
-    * Website info...marketer is "F2"
-    * InSite
-    * CNAME docs, QA domain for docs
+    * ~~Website info...marketer is "F2"~~
+    * On Demand Analytics
+    * ~~CNAME docs, QA domain for docs~~
     * APIs
         * Quote, chart, etc - copy from dev.markitondemand
         * Data entitlements with DS
