@@ -46,24 +46,19 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ### Changes ###
 
-* In App Manifest, replace InstanceID property that's part of Apps with namespace for app
-* F2apps - class is AppId
-* changes to app API
-    * AppAssets => AppManifest
-    * App.URL => App.ManifestUrl
-* App Class
+* ~~In App Manifest, replace InstanceID property that's part of Apps with namespace for app~~
+* ~~F2apps - class is AppId~~
+* ~~changes to app API~~
+    * ~~AppAssets => AppManifest~~
+    * ~~App.URL => App.ManifestUrl~~
+* ~~App Class~~
 
-`
+        F2.Apps[<AppID>] = (function(){ 
+            var App_Class = function(){
+            }
 
-F2.Apps[<AppID>] = (function(){ 
-	
-	App_class = func(){
-
-	}
-
-	return new App_class();
-});
-`
+            return App_Class;
+        });
 
 * ~~Write script to combine third-party libs and f2.js into single download~~
 * ~~Split f2.js into separate modules~~
@@ -90,11 +85,15 @@ F2.Apps[<AppID>] = (function(){
     * ~~maximize/minimize~~ **Will be handled by WIDTH_CHANGE events**
     * list of symbols
 * ui
-    * show/hide loader
+    * show/hide loader `F2.UI.showLoader()` `F2.UI.hideLoader()`
     * dialogs
-        * create(option)
-        * alert
-        * confirm
+        * alert `F2.UI.Dialogs.alert("Warning!")`
+        * confirm `F2.UI.Dialogs.confirm(okCallback, cancelCallback)`
+        * create(option) `F2.UI.Dialogs.create(headerHtml, bodyHtml, footerHtml)`
+    * Code must pass function call up to parent window for Apps within iframe
+        * Parent window must pass confirm callbacks back down into iframe
+    * Do we need custom dialogs?
+        * How do events get attached?
 * create single app Container
 * create container width fixed placement/no chrome apps
 * ~~enable "bundled requests" which allow for multiple apps to be loaded with a single request to the server, similar to how WidgetApi currently allows apps to be loaded~~
