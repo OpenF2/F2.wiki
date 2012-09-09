@@ -85,13 +85,13 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
     * ~~maximize/minimize~~ **Will be handled by WIDTH_CHANGE events**
     * list of symbols
 * ui
-    * show/hide loader `F2.UI.showLoader()` `F2.UI.hideLoader()`
+    * ~~show/hide loader `F2.UI.showLoader()` `F2.UI.hideLoader()`~~
     * modals
-        * alert `F2.UI.Modals.alert("Warning!")`
-        * confirm `F2.UI.Modals.confirm(okCallback, cancelCallback)`
+        * ~~alert `F2.UI.Modals.alert("Warning!")`~~
+        * ~~confirm `F2.UI.Modals.confirm(okCallback, cancelCallback)`~~
         * create(option) `F2.UI.Modals.create(headerHtml, bodyHtml, footerHtml)`
-    * Code must pass function call up to parent window for Apps within iframe
-        * Parent window must pass confirm callbacks back down into iframe
+    * ~~Code must pass function call up to parent window for Apps within iframe~~
+        * ~~Parent window must pass confirm callbacks back down into iframe~~
     * Do we need custom dialogs?
         * How do events get attached?
 * create single app Container
