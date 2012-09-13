@@ -3,7 +3,7 @@ Keeping track of what is coming in future versions of both the [F2 specification
 ## 1.1.0
 
 * F2.js
-** Notifications
-** Log levels (`F2.log()`)
+    * Notifications
+    * Log levels (`F2.log()`)
 * F2 Spec
-** _
+    * _
