@@ -1,11 +1,8 @@
 ## Project Tracking ##
 
-Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) site for more goodies. This is just technology-related to-dos and is rough around the edges.
+Don't miss the [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) site for more goodies.
 
 ## Sites
-
-* Hub 3
-    * July 15, 2013 -- Bloomberg 2.0, chromium, "OSS", still orange & black, 
 
 * Marketing site
     * ~~New SVN repo for MVC site~~
@@ -18,9 +15,9 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
         * Quote, chart, etc - copy from dev.markitondemand
         * Data entitlements with DS
 * DESIGN
-    * F2 logo
-    * F2 marketing site
-    * F2 docs site
+    * F2 logo (for twitter, github, etc)
+    * F2 marketing site (www)
+    * F2 docs site (docs)
 
 ## Register ##
 
@@ -39,10 +36,12 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
 
 ## Spec ##
 
-* ~~Update content on How to Build an App based on Brian's work~~
-* ~~Start MD conversion, auto-build~~
+* Container spec
+* Overview stuff (KD is helping)
 
 ## Code ##
+
+* Need License embedded in all files
 
 ### Changes ###
 
@@ -52,14 +51,6 @@ Don't miss Michael's [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.
     * ~~AppAssets => AppManifest~~
     * ~~App.URL => App.ManifestUrl~~
 * ~~App Class~~
-
-        F2.Apps[<AppID>] = (function(){ 
-            var App_Class = function(){
-            }
-
-            return App_Class;
-        });
-
 * ~~Write script to combine third-party libs and f2.js into single download~~
 * ~~Split f2.js into separate modules~~
 * ~~Attempt to switch to YUIDoc as it should document the module pattern better than jsdoc~~
