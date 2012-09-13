@@ -5,6 +5,6 @@ Keeping track of what is coming in future versions of both the [F2 specification
 * F2.js
     * Notifications - HTML5 notification API first, fallback to growl-like in-page notification.
     * Log levels within `F2.log()` for INFO, WARN, ERROR
-    * 
+    * Targeted context passing (wildcard AppIDs)
 * F2 Spec
     * _
