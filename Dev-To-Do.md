@@ -17,18 +17,13 @@ Don't miss the [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) s
 
 ## Register ##
 
-* Enter email address
-* Web sends confirmation email to user
-* User clicks link back to MOD site to generate ID
-* AppId => "com_markit_hub"
+* Choose AppID Form
+    * Tidy up form validation
 * QID
-    * Takes APPID and Email address, fails if ID exists
-    * Table for all the fields
+    * Table for all the fields (currently finalizing input and output fields)    
 * Data goes in Customer
-    * Make some extra tables for more data
-    * We will have new CustNums for Develoer Center
+    * Make some extra tables for more data    
     * App ID, CustNum, Developer Email (App Name, App Status, description, thumbnail)
-* Does DE have an email confirmation system?
 
 ## Spec ##
 
