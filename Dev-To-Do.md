@@ -32,7 +32,18 @@ Don't miss the [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) s
 
 ## Code ##
 
-* 
+### App Tester ###
+* Should the App Tester be a part of the download?  Or just a page on developer.openf2.com where a developer could enter AppConfig information and see their App in action?
+* Tester Ideas:
+    * Toggle css theme (similar to jqueryui.com theme switcher)
+    * Display App several times on the page:
+        # no iframe, w/chrome
+        # no iframe, w/o chrome
+        # iframe w/chrome
+        # iframe w/o chrome
+        # span8
+        # span12
+    * Allow user to enter App information and save it to cookie (but provide ability to edit)
 
 ### Containers ###
 
