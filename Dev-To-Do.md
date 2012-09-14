@@ -32,7 +32,7 @@ Don't miss the [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) s
 
 ## Code ##
 
-* Need License embedded in all files
+* 
 
 ### Containers ###
 
@@ -43,13 +43,6 @@ Don't miss the [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) s
 * ui.Modals
     * create(option) `F2.UI.Modals.create(headerHtml, bodyHtml, footerHtml)`
         * Do we need custom dialogs? How do events get attached?
-
-## SSO ##
-
-* **SSO is OUT for phase 1**
-* Determine means for Container to authenticate Apps (OpenID, OAuth, etc)
-* Pros/Cons of SAML
-* David R. to look into [OpenID Connect](http://openid.net/specs/openid-connect-basic-1_0.html)
 
 ## Legal ##
 
