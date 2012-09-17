@@ -34,12 +34,12 @@ Don't miss the [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) s
 * Tester Ideas:
     * Toggle css theme (similar to jqueryui.com theme switcher)
     * Display App several times on the page:
-        # no iframe, w/chrome
-        # no iframe, w/o chrome
-        # iframe w/chrome
-        # iframe w/o chrome
-        # span8
-        # span12
+        1. no iframe, w/chrome
+        1. no iframe, w/o chrome
+        1. iframe w/chrome
+        1. iframe w/o chrome
+        1. span8
+        1. span12
     * Allow user to enter App information and save it to cookie (but provide ability to edit)
 
 ### Containers ###
