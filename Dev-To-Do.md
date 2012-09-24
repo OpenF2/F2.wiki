@@ -29,6 +29,13 @@ Don't miss the [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) s
 
 ## Code ##
 
+### Versioning ###
+
+* Build.js to create json file
+* Frank's site DCLToHTTP to json file (either on docs* or raw*)
+    * cache for 8 hours
+* For Docs and SDK, regex a field to search and replace
+
 ### App Tester ###
 * Should the App Tester be a part of the download?  Or just a page on developer.openf2.com where a developer could enter AppConfig information and see their App in action?
 * Tester Ideas:
