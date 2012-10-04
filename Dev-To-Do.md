@@ -13,8 +13,12 @@
 * FM - add "Developer" to top nav and make it active (on LI) after Examples before GH link
 * MR/KD - example app text (per app)
 * Promote apps to PRD, point to PRD apps.
+* FM: change home page to match new proto (lower portion)
+* Responsive CSS for marketing site
+* AppID - open developer site in new window
+* MR - new image for iPhone + hairy arm since screenshot isn't a mobile site
+* FM: Touch up AppID bugs? Not sure what we just saw
 * 
-* AppID
 
 ## Sites
 
