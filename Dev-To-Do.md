@@ -1,6 +1,20 @@
 ## Project Tracking ##
 
-Don't miss the [F2 Project Tracking](http://dev2.dev.local/protos/F2/home.asp) site for more goodies.
+## 10/4
+
+* MH - add navbarmini to Dev & Ref full time; shrink docs subnav, leave rest in place
+* MH - add .f2-btn to CSS
+* MH: 222nd pass on docs
+* BB - fix App IDs in examples http://docs.openf2.org/sdk/classes/F2.html
+* BB - 2nd pass on SDK docs
+* FM - Add row/span to containers on Developer site
+* FM - add .f2-btn to all buttons on .NET pages
+* FM - add same footer to developer. and /examples
+* FM - add "Developer" to top nav and make it active (on LI) after Examples before GH link
+* MR/KD - example app text (per app)
+* Promote apps to PRD, point to PRD apps.
+* 
+* AppID
 
 ## Sites
 
