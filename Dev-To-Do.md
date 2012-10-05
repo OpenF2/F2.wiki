@@ -2,8 +2,8 @@
 
 ## 10/4
 
-* MH - add navbarmini to Dev & Ref full time; shrink docs subnav, leave rest in place
-* MH - add .f2-btn to CSS
+* MH - add navbarmini to Dev & Ref full time; ~~shrink docs subnav, leave rest in place~~
+* MH - add .f2-btn to CSS, then Frank to add to buttons
 * MH: 222nd pass on docs
 * BB - fix App IDs in examples http://docs.openf2.org/sdk/classes/F2.html
 * BB - 2nd pass on SDK docs
@@ -17,10 +17,11 @@
 * FM - move create/cancel buttons into main Well not on their own
 * MR/KD - example app text (per app)
 * Promote apps to PRD, point to PRD apps.
-* FM: change home page to match new proto (lower portion)
-* Responsive CSS for marketing site
-* AppID - open developer site in new window
-* MR - new image for iPhone + hairy arm since screenshot isn't a mobile site
+* FM: home page marketing change to UL
+* MH/FM: Responsive CSS for marketing site
+* MH: AppID - open developer site in new window
+* ~~MR - new image for iPhone + hairy arm since screenshot isn't a mobile site~~
+* FM - look into ShortURL oddness
 
 ## Sites
 
