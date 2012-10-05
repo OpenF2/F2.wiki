@@ -7,10 +7,14 @@
 * MH: 222nd pass on docs
 * BB - fix App IDs in examples http://docs.openf2.org/sdk/classes/F2.html
 * BB - 2nd pass on SDK docs
-* FM - Add row/span to containers on Developer site <--Done
-* FM - add .f2-btn to all buttons on .NET pages <--Done
-* FM - add same footer to developer. and /examples <--Done
-* FM - add "Developer" to top nav and make it active (on LI) after Examples before GH link <-- DONE
+* ~~FM - Add row/span to containers on Developer site~~
+* ~~FM - add .f2-btn to all buttons on .NET pages~~ <--Done
+* ~~FM - add same footer to developer. and /examples~~ <--Done
+* ~~FM - add "Developer" to top nav and make it active (on LI) after Examples before GH link~~ <-- DONE
+* FM - add helper text under App ID fields
+* FM - add background noise to whole page so it repeats on shorter pages
+* FM - clean up form fields on Create/Edit app
+* FM - move create/cancel buttons into main Well not on their own
 * MR/KD - example app text (per app)
 * Promote apps to PRD, point to PRD apps.
 * FM: change home page to match new proto (lower portion)
