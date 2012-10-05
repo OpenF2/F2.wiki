@@ -7,18 +7,16 @@
 * MH: 222nd pass on docs
 * BB - fix App IDs in examples http://docs.openf2.org/sdk/classes/F2.html
 * BB - 2nd pass on SDK docs
-* FM - Add row/span to containers on Developer site
-* FM - add .f2-btn to all buttons on .NET pages
-* FM - add same footer to developer. and /examples
-* FM - add "Developer" to top nav and make it active (on LI) after Examples before GH link
+* FM - Add row/span to containers on Developer site <--Done
+* FM - add .f2-btn to all buttons on .NET pages <--Done
+* FM - add same footer to developer. and /examples <--Done
+* FM - add "Developer" to top nav and make it active (on LI) after Examples before GH link <-- DONE
 * MR/KD - example app text (per app)
 * Promote apps to PRD, point to PRD apps.
 * FM: change home page to match new proto (lower portion)
 * Responsive CSS for marketing site
 * AppID - open developer site in new window
 * MR - new image for iPhone + hairy arm since screenshot isn't a mobile site
-* FM: Touch up AppID bugs? Not sure what we just saw
-* 
 
 ## Sites
 
