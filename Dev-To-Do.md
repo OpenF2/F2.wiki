@@ -2,12 +2,16 @@
 
 ## 10/8
 
+* MH: add respond.js to docs site 
 * MH - get ECP for promotions
 * All - IE!!!!!
     * FM - slideshow, footer
-    * FM - letter
+    * FM - letter, examples
     * 
-* Example apps page - needs CSS tuneup (container.css)
+* Example apps page
+    * needs CSS tuneup (container.css)
+    * app titles need to be changed
+    * Need text
 * Nav within docs.openf2 site -- add subnav
 * MH - ~~add navbarmini to Dev & Ref full time;~~ ~~shrink docs subnav, leave rest in place~~
 * MH - add .f2-btn to CSS, then Frank to add to buttons
