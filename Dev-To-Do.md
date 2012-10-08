@@ -2,7 +2,7 @@
 
 ## 10/4
 
-* MH - add navbarmini to Dev & Ref full time; ~~shrink docs subnav, leave rest in place~~
+* MH - ~~add navbarmini to Dev & Ref full time;~~ ~~shrink docs subnav, leave rest in place~~
 * MH - add .f2-btn to CSS, then Frank to add to buttons
 * MH: 222nd pass on docs
 * ~~BB - fix App IDs in examples http://docs.openf2.org/sdk/classes/F2.html~~
@@ -12,17 +12,20 @@
 * ~~FM - add same footer to developer. and /examples~~ <--Done
 * ~~FM - add "Developer" to top nav and make it active (on LI) after Examples before GH link~~ <-- DONE
 * FM - add helper text under App ID fields
-* FM - add background noise to whole page so it repeats on shorter pages
-* FM - clean up form fields on Create/Edit app
-* FM - move create/cancel buttons into main Well not on their own
+* FM ~~- add background noise to whole page so it repeats on shorter pages~~
+* FM ~~- clean up form fields on Create/Edit app~~
+* FM ~~- move create/cancel buttons into main Well not on their own~~
 * MR/KD - example app text (per app)
 * Promote apps to PRD, point to PRD apps.
-* FM: home page marketing change to UL
+* FM: ~~home page marketing change to UL~~
 * MH/FM: Responsive CSS for marketing site
+    * image slideshow thingy
+    * footer across all pages
+    * home page list collapsing
 * MH: AppID - open developer site in new window
 * ~~MR - new image for iPhone + hairy arm since screenshot isn't a mobile site~~
 * FM - look into ShortURL oddness
-
+* MR - f/u with JB on QIDs in prod
 ## Sites
 
 * Marketing site
