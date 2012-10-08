@@ -2,7 +2,12 @@
 
 ## 10/4
 
+* MH - get ECP for promotions
 * All - IE!!!!!
+    * FM - slideshow, footer
+    * FM - letter
+    * 
+* Example apps page - needs CSS tuneup (container.css)
 * Nav within docs.openf2 site -- add subnav
 * MH - ~~add navbarmini to Dev & Ref full time;~~ ~~shrink docs subnav, leave rest in place~~
 * MH - add .f2-btn to CSS, then Frank to add to buttons
