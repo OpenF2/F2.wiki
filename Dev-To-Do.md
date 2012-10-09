@@ -15,10 +15,12 @@
     * Need text
 * Nav within docs.openf2 site -- add subnav
 * MH - ~~add navbarmini to Dev & Ref full time;~~ ~~shrink docs subnav, leave rest in place~~
-* MH - add .f2-btn to CSS, then Frank to add to buttons
+* ~~MH - add .f2-btn to CSS, then Frank to add to buttons~~
 * FM - build JT's letter page
 * FM - wire in quote app on Examples
-* MH: 222nd pass on docs
+* MH: Docs
+    * Container page
+    * Links throughout
 * ~~BB - fix App IDs in examples http://docs.openf2.org/sdk/classes/F2.html~~
 * ~~BB - 2nd pass on SDK docs~~
 * ~~FM - Add row/span to containers on Developer site~~
