@@ -6,7 +6,7 @@
 * ~~MH: add respond.js to docs site~~
 * MH - get ECP for promotions
 * All - IE!!!!!
-    * FM - slideshow, footer
+    * FM - ~~slideshow~~, footer
     * FM - letter, examples
     * 
 * Example apps page
