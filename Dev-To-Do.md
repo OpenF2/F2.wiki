@@ -8,20 +8,19 @@
 * MH: change "a F2 app" to "an F2 app" and update links
 * ~~MH: Add more padding to .level3 so nested links work~~
 * ~~MH: add respond.js to docs site~~
-* MH - get ECP for promotions
+* ~~MH - get ECP for promotions~~
 * All - IE!!!!!
-    * FM - ~~slideshow~~, footer
+    * FM - footer
     * FM - letter, examples
-    * 
 * Example apps page
     * needs CSS tuneup (container.css)
     * app titles need to be changed
     * Need text
-* Nav within docs.openf2 site -- add subnav
+* BB: Nav within docs.openf2 site -- add subnav
 * MH - ~~add navbarmini to Dev & Ref full time;~~ ~~shrink docs subnav, leave rest in place~~
 * ~~MH - add .f2-btn to CSS, then Frank to add to buttons~~
 * ~~FM - build JT's letter page~~
-* FM - wire in quote app on Examples
+* ~~FM - wire in quote app on Examples~~
 * MH: Docs
     * Container page
     * Links throughout
@@ -36,7 +35,7 @@
 * FM ~~- clean up form fields on Create/Edit app~~
 * FM ~~- move create/cancel buttons into main Well not on their own~~
 * MR/KD - example app text (per app)
-* Promote apps to PRD, point to PRD apps.
+* ~~Promote apps to PRD, point to PRD apps.~~
 * FM: ~~home page marketing change to UL~~
 * MH/FM: Responsive CSS for marketing site
     * image slideshow thingy
@@ -45,7 +44,7 @@
 * ~~MH: AppID - open developer site in new window~~
 * ~~MR - new image for iPhone + hairy arm since screenshot isn't a mobile site~~
 * FM - look into ShortURL oddness
-* Jeremy B - promote QIDs Tuesday afternoon
+* ~~Jeremy B - promote QIDs Tuesday afternoon~~
 ## Sites
 
 * Marketing site
