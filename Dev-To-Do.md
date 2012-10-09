@@ -2,6 +2,8 @@
 
 ## 10/8
 
+* FM: move github to bottom on home page sections
+* FM: move launch letter link to end of paragraph, make open in same window
 * MH: change "a F2 app" to "an F2 app" and update links
 * ~~MH: Add more padding to .level3 so nested links work~~
 * ~~MH: add respond.js to docs site~~
