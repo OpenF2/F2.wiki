@@ -16,7 +16,7 @@
 * Nav within docs.openf2 site -- add subnav
 * MH - ~~add navbarmini to Dev & Ref full time;~~ ~~shrink docs subnav, leave rest in place~~
 * ~~MH - add .f2-btn to CSS, then Frank to add to buttons~~
-* FM - build JT's letter page
+* ~~FM - build JT's letter page~~
 * FM - wire in quote app on Examples
 * MH: Docs
     * Container page
