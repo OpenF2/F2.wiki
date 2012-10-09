@@ -38,10 +38,10 @@
     * image slideshow thingy
     * footer across all pages
     * home page list collapsing
-* MH: AppID - open developer site in new window
+* ~~MH: AppID - open developer site in new window~~
 * ~~MR - new image for iPhone + hairy arm since screenshot isn't a mobile site~~
 * FM - look into ShortURL oddness
-* MR - f/u with JB on QIDs in prod
+* Jeremy B - promote QIDs Tuesday afternoon
 ## Sites
 
 * Marketing site
