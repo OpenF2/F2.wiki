@@ -2,6 +2,7 @@
 
 ## 10/8
 
+* MH: change "a F2 app" to "an F2 app" and update links
 * ~~MH: Add more padding to .level3 so nested links work~~
 * ~~MH: add respond.js to docs site~~
 * MH - get ECP for promotions
