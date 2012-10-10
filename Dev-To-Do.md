@@ -49,6 +49,7 @@
     * export F2.min.js to root folder as F2.js
     * update README.md to remove build instructions
     * create README.md in build folder to have build instructions
+* BB - lowercase 'c' and 'a' for Container and Apps within SDK documentation
 ## Sites
 
 * Marketing site
