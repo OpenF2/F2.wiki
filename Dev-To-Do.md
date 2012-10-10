@@ -45,6 +45,10 @@
 * ~~MR - new image for iPhone + hairy arm since screenshot isn't a mobile site~~
 * FM - look into ShortURL oddness
 * ~~Jeremy B - promote QIDs Tuesday afternoon~~
+* BB - move build.js, F2.json up into a build folder.
+    * export F2.min.js to root folder as F2.js
+    * update README.md to remove build instructions
+    * create README.md in build folder to have build instructions
 ## Sites
 
 * Marketing site
