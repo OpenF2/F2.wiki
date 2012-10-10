@@ -50,6 +50,7 @@
     * update README.md to remove build instructions
     * create README.md in build folder to have build instructions
 * BB - lowercase 'c' and 'a' for Container and Apps within SDK documentation
+* BB - remove index-temp.html for docs
 ## Sites
 
 * Marketing site
