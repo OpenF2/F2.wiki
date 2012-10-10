@@ -16,7 +16,7 @@
     * needs CSS tuneup (container.css)
     * app titles need to be changed
     * Need text
-* BB: Nav within docs.openf2 site -- add subnav
+* ~~BB: Nav within docs.openf2 site -- add subnav~~
 * MH - ~~add navbarmini to Dev & Ref full time;~~ ~~shrink docs subnav, leave rest in place~~
 * ~~MH - add .f2-btn to CSS, then Frank to add to buttons~~
 * ~~FM - build JT's letter page~~
@@ -50,7 +50,7 @@
     * update README.md to remove build instructions
     * create README.md in build folder to have build instructions
 * BB - lowercase 'c' and 'a' for Container and Apps within SDK documentation
-* BB - remove index-temp.html for docs
+* ~~BB - remove index-temp.html for docs~~
 ## Sites
 
 * Marketing site
