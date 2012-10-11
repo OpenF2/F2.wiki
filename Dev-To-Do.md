@@ -13,9 +13,9 @@
     * needs CSS tuneup (container.css)
     * if time, redesign page based on MR's design.
 * MH: Docs
-    * Change docs template to use SDK version in header
-    * Add docs version to footer
-    * Container page
+    * ~~Change docs template to use SDK version in header~~
+    * ~~Add docs version to footer~~
+    * ~~Container page~~
     * Links throughout
     * change "a F2 app" to "an F2 app" and update links
 * BB:
