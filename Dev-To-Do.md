@@ -2,6 +2,7 @@
 
 ## 10/11
 
+* MH: ask Jon about cert on www
 * FM: make footer match on both sides, match proto
 * Tickets
 * All - IE!!!!!
