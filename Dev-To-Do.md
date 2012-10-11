@@ -18,8 +18,10 @@
     * Container page
     * Links throughout
     * change "a F2 app" to "an F2 app" and update links
-* BB: .com>.org redirect on developer site + ticket to WA
-* BB: search & replace in SDK docs for new development page URLs
+* BB:
+    * ~~.com>.org redirect on developer site~~
+    * ~~ticket to WA~~ - TT0194449
+    * search & replace in SDK docs for new development page URLs
 * FM - look into ShortURL oddness
 
 ## 10/8
