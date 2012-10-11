@@ -3,6 +3,7 @@
 ## 10/11
 
 * FM: make footer match on both sides, match proto
+* Tickets
 * All - IE!!!!!
 * FM: Home page, change opacity iPad portrait and smaller 
 * FM: Letter page needs help
