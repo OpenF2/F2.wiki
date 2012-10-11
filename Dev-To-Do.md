@@ -6,7 +6,7 @@
 * FM: make footer match on both sides, match proto
 * Tickets
 * All - IE!!!!!
-* FM: Home page, change opacity iPad portrait and smaller 
+* ~~FM: Home page, change opacity iPad portrait and smaller~~ 
 * FM: Letter page needs help
 * Example apps page
     * needs complete design review (apps have diff font sizes, links to open new windows, etc)
