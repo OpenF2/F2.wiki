@@ -1,5 +1,25 @@
 ## Project Tracking ##
 
+## 10/11
+
+* FM: make footer match on both sides, match proto
+* All - IE!!!!!
+* FM: Home page, change opacity iPad portrait and smaller 
+* FM: Letter page needs help
+* Example apps page
+    * needs complete design review (apps have diff font sizes, links to open new windows, etc)
+    * needs CSS tuneup (container.css)
+    * if time, redesign page based on MR's design.
+* MH: Docs
+    * Change docs template to use SDK version in header
+    * Add docs version to footer
+    * Container page
+    * Links throughout
+    * change "a F2 app" to "an F2 app" and update links
+* BB: .com>.org redirect on developer site + ticket to WA
+* BB: search & replace in SDK docs for new development page URLs
+* FM - look into ShortURL oddness
+
 ## 10/8
 
 * FM: ~~all the header links need to be updated across www and developer~~
