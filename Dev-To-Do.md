@@ -21,7 +21,7 @@
 * BB:
     * ~~.com>.org redirect on developer site~~
     * ~~ticket to WA~~ - TT0194449
-    * search & replace in SDK docs for new development page URLs
+    * ~~search & replace in SDK docs for new development page URLs~~
 * FM - look into ShortURL oddness
 
 ## 10/8
