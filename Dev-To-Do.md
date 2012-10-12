@@ -3,11 +3,11 @@
 ## 10/11
 
 * MH: ask Jon about cert on www
-* FM: make footer match on both sides, match proto
+* ~~FM: make footer match on both sides, match proto~~
 * Tickets
-* All - IE!!!!!
+* ~~All - IE!!!!!~~
 * ~~FM: Home page, change opacity iPad portrait and smaller~~ 
-* FM: Letter page needs help
+* ~~FM: Letter page needs help~~
 * Example apps page
     * needs complete design review (apps have diff font sizes, links to open new windows, etc)
     * needs CSS tuneup (container.css)
