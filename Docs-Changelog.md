@@ -1,3 +1,15 @@
+## v1.0.3
+
+Released November 11, 2012
+
+* All new 'Get Started' sections under App & Container Development
+* New ‘F2 Basic App Template’ download
+* Added more-specific code snippets throughout docs
+* Added line numbers to all code snippets
+* Javascript & CSS tweaks to docs templates
+* Typos in docs
+* Readme update
+
 ## v1.0.2
 
 Released October 24, 2012.
