@@ -9,6 +9,7 @@ Released November 11, 2012
 * Javascript & CSS tweaks to docs templates
 * Typos in docs
 * Readme update
+* Released with [SDK 1.0.1](https://github.com/OpenF2/F2/wiki/SDK-Changelog)
 
 ## v1.0.2
 
