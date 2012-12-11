@@ -2,7 +2,7 @@
 
 Released December 11, 2012
 
-* Fixed #14
+* Fixed [#14](https://github.com/OpenF2/F2/pull/14)
 * Addition of more complex Context examples
 * Addition of Context > Container-to-App (Server) 
 * Updated markitdown templates 
