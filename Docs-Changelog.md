@@ -1,3 +1,15 @@
+## v1.0.4
+
+Released December 11, 2012
+
+* Fixed #14
+* Addition of more complex Context examples
+* Addition of Context > Container-to-App (Server) 
+* Updated markitdown templates 
+* Added new F2 Basic App sample download (zip)
+* Changed `appShell` to `appRoot` in Getting Started sample code
+* Typos and other minor changes
+
 ## v1.0.3
 
 Released November 11, 2012
