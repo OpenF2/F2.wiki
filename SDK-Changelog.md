@@ -1,3 +1,9 @@
+## v1.0.2
+
+Released December 11, 2012
+
+* Enhancement [#12](https://github.com/OpenF2/F2/issues/12)
+
 ## v1.0.1
 
 Released November 11, 2012
