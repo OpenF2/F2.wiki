@@ -3,8 +3,8 @@
 Released February 1, 2013
 
 * Updated Basics > Who (Advisory Board)
-* Fixed #16
-* Fixed #18
+* Fixed [#16](https://github.com/OpenF2/F2/issues/16)
+* Fixed [#18](https://github.com/OpenF2/F2/issues/18)
 * Updated to copyright 2013
 * Typos and other minor changes
 

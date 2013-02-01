@@ -3,7 +3,7 @@
 Released February 1, 2013
 
 * Added extra error handling to `F2.registerApps`
-* Fixed #17
+* Fixed [#17](https://github.com/OpenF2/F2/issues/17)
 * Changed all references of `$` to `jQuery` (no conflict)
 * Added `.gitattributes` and LF normalization
 * Added baseline F2.js unit testing powered by Jasmine (more to come!)
