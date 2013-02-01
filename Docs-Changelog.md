@@ -1,3 +1,13 @@
+## v1.0.5
+
+Released February 1, 2013
+
+* Updated Basics > Who (Advisory Board)
+* Fixed #16
+* Fixed #18
+* Updated to copyright 2013
+* Typos and other minor changes
+
 ## v1.0.4
 
 Released December 11, 2012

@@ -1,3 +1,13 @@
+## v1.0.3
+
+Released February 1, 2013
+
+* Added extra error handling to `F2.registerApps`
+* Fixed #17
+* Changed all references of `$` to `jQuery` (no conflict)
+* Added `.gitattributes` and LF normalization
+* Added baseline F2.js unit testing powered by Jasmine (more to come!)
+
 ## v1.0.2
 
 Released December 11, 2012
