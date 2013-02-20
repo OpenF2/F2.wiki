@@ -1,6 +1,6 @@
 # Contributing to F2
 
-Coding standards promote a common vocabulary and syntax so that our fellow developers can concentrate on _what_ you're saying rather than on _how_ you're saying it. It is ultimately up to you how you write your own code, but please become familiar with the standards and use them when contributing back to [F2 project on GitHub](https://github.com/OpenF2/F2).
+Coding standards promote a common vocabulary and syntax so that our fellow developers can concentrate on _what_ you're saying rather than on _how_ you're saying it. It is ultimately up to you how you write your own code, but please become familiar with the standards and use them when contributing back to the [F2 project on GitHub](https://github.com/OpenF2/F2).
 
 Coding standards help an individual project, and also make it easier for one project to reuse components from another project. This, of course, is a core component of F2.
 
@@ -24,7 +24,7 @@ Like their HTML/CSS guide, [Google's JavaScript Style Guide](https://google-styl
 
 ## Tabs vs. Spaces
 
-This one is easy and deserves its own call-out: **_tabs!_** Your F2 code should be indented with tabs.
+This one is easy and deserves its own call-out: **tabs!** Your F2 code should be indented with tabs.
 
 
 
