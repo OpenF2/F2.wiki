@@ -1,4 +1,4 @@
-F2 is an open framework for the financial services industry. Visit [OpenF2.org](http://www.openf2.org) for 
+F2 is an open web integration framework for the financial services industry. Visit [OpenF2.org](http://www.openf2.org) for 
 more information, or follow us on Twitter [@OpenF2](https://twitter.com/OpenF2) or [subscribe to the F2 blog](http://blog.openf2.org).
 
 ## F2 Wiki
