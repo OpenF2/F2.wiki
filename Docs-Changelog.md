@@ -1,3 +1,9 @@
+## New Changelog
+
+For releases prior to F2 1.1, we had separate tracks for the [Docs](Docs-Changelog) and the [SDK](SDK-Changelog). Starting with the 1.1 release and going forward, we combined releases into a single channel for easier distribution and use of F2.
+
+Review the [combined F2 changelog](Changelog) as this wiki won't be updated any longer.
+
 ## v1.0.5
 
 Released February 1, 2013
