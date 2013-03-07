@@ -35,6 +35,8 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 * Typos and other minor changes
 * Bug fixes
 
+**Released March 7, 2013**
+
 ## F2 1.2
 
 * Add source maps for F2.js, [#28](https://github.com/OpenF2/F2/issues/28)
@@ -70,8 +72,15 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
 ## F2 1.4
 
-* Expand, clarify and define boundaries and responsibilities for container & app entitlements. This means identifying who is responsible for entitling what and where at what level.* Add Container > App authentication recommendations to spec. This will not include _how_ to authenticate but rather define requirements. For example, if you wanted to use the [SAML](http://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) protocol, the F2 specification will outline what steps you’d need to take to ensure your F2-enabled solution work with SAML.* Expand searchable universe of F2 IDs beyond global equities* Add F2 ID javascript plugin ## F2 1.5
-* Evaluate building F2 adapters for proprietary frameworks* Add simpler legacy and secure app integration methods in F2.js (replacing current manual iframe injection)* Add more example apps to the project on GitHub and redesign example containers
+* Expand, clarify and define boundaries and responsibilities for container & app entitlements. This means identifying who is responsible for entitling what and where at what level.
+* Add Container > App authentication recommendations to spec. This will not include _how_ to authenticate but rather define requirements. For example, if you wanted to use the [SAML](http://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) protocol, the F2 specification will outline what steps you’d need to take to ensure your F2-enabled solution work with SAML.
+* Expand searchable universe of F2 IDs beyond global equities
+* Add F2 ID javascript plugin 
+
+## F2 1.5
+* Evaluate building F2 adapters for proprietary frameworks
+* Add simpler legacy and secure app integration methods in F2.js (replacing current manual iframe injection)
+* Add more example apps to the project on GitHub and redesign example containers
 
 ============
 
