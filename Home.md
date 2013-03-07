@@ -7,8 +7,7 @@ more information, or follow us on Twitter [@OpenF2](https://twitter.com/OpenF2) 
 * [Contributing to F2](https://github.com/OpenF2/F2/blob/master/CONTRIBUTING.md)
 * [F2.js Browser Compatibility](https://github.com/OpenF2/F2/wiki/Browser-Compatibility)
 * [Coding Standards](https://github.com/OpenF2/F2/wiki/Coding-Standards)
-* [F2 Spec Changelog](https://github.com/OpenF2/F2/wiki/Docs-Changelog) _("Docs")_
-* [F2.js SDK Changelog](https://github.com/OpenF2/F2/wiki/SDK-Changelog)
+* [F2 Changelog & Release Notes](https://github.com/OpenF2/F2/wiki/Changelog)
 * [License](https://github.com/OpenF2/F2/wiki/License)
 
 ## Resources
