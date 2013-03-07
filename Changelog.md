@@ -8,7 +8,7 @@ Released March 7, 2013
 * Typos and other minor changes
 * Bug fixes
 
-For full details and the commit history, review [pull request #36](https://github.com/OpenF2/F2/pull/36).
+For full details and the commit history, review [pull request #36](https://github.com/OpenF2/F2/pull/36) and [all Issues associated with the 1.1 milestone](https://github.com/OpenF2/F2/issues?milestone=6&state=closed).
 
 ## Previous Releases
 
