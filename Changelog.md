@@ -1,3 +1,9 @@
+## F2 1.1.1
+
+Released March 18, 2013
+* [#51](https://github.com/OpenF2/F2/issues/51) - Version number broken in 1.1
+* [#52](https://github.com/OpenF2/F2/issues/52) - Bootstrap modals not minified
+
 ## F2 1.1
 
 Released March 7, 2013
