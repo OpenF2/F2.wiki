@@ -2,7 +2,7 @@
 
 We have assembled this roadmap largely based on feedback we've received from the F2 community. There are many components of the framework under constant development and, as a result, this roadmap is far from set-in-stone. 
 
-If you have anything you'd like to see added, removed or simply moved from one release to another, [let us know](#contributions-to-the-roadmap).
+If you have anything you'd like to see added, removed or simply moved from one release to another, [let us know](#contributions-to-the-roadmap). For more recent developments, [review the changelog](./Changelog).
 
 Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
@@ -39,6 +39,7 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
 ## F2 1.2
 
+* Add Continuous Integration for test suite, [#43](https://github.com/OpenF2/F2/issues/43)
 * Add source maps for F2.js, [#28](https://github.com/OpenF2/F2/issues/28)
 * Evaluate [LightningJS](http://lightningjs.com/), [Caja](http://code.google.com/p/google-caja/), [AdSafe](http://www.adsafe.org), [dojox.secure](http://dojotoolkit.org/reference-guide/1.8/dojox/secure.html) or similar for an added security layer for containers and apps through F2.js
 * Evaluate and design security model for passing Context, including targeted messaging to and from apps (targeting 1.3 release)
