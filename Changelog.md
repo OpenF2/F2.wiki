@@ -1,3 +1,14 @@
+## F2 1.1.2
+Released April 8, 2013
+* [#37](https://github.com/OpenF2/F2/issues/37) - Add CSS namespacing rules to spec for Container Developers
+* [#43](https://github.com/OpenF2/F2/issues/43) - Investigate adding Continuous Integration
+* [#44](https://github.com/OpenF2/F2/issues/44) - Inlines not evaled if a script is not included
+* [#47](https://github.com/OpenF2/F2/issues/47) - Example app Chart: remove dependency on "$.browser"
+* [#48](https://github.com/OpenF2/F2/issues/48) - Delegate events in HelloWorld example app
+* [#54](https://github.com/OpenF2/F2/issues/54) - Example compare tool
+* [#55](https://github.com/OpenF2/F2/issues/55) - Can't pass single AppManifest into F2.registerApps
+* [#64](https://github.com/OpenF2/F2/issues/64) - Create tag for all stable releases when they are phased out.
+
 ## F2 1.1.1
 
 Released March 18, 2013
