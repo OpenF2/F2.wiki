@@ -2,40 +2,11 @@
 
 We have assembled this roadmap largely based on feedback we've received from the F2 community. There are many components of the framework under constant development and, as a result, this roadmap is far from set-in-stone. 
 
-If you have anything you'd like to see added, removed or simply moved from one release to another, [let us know](#contributions-to-the-roadmap). For more recent developments, [review the changelog](./Changelog).
+If you have anything you'd like to see added, removed or simply moved from one release to another, [let us know](#contributions-to-the-roadmap) and we'll discuss it. For the F2 release history, [review the changelog](https://github.com/OpenF2/F2/wiki/Changelog).
 
 Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
-## Docs v1.0.5
-
-* Updated Basics > Who
-* Fixed [#16](https://github.com/OpenF2/F2/issues/16)
-* Fixed [#18](https://github.com/OpenF2/F2/issues/18)
-* Updated to copyright 2013
-* Typos and other minor changes
-
-**Released February 1, 2013**
-
-## F2.js SDK v1.0.3
-
-* Added extra error handling to `F2.registerApps()`
-* Fixed [#17](https://github.com/OpenF2/F2/issues/17)
-* Changed all references of `$` to `jQuery` (no conflict)
-* Added `.gitattributes` and LF normalization
-* Added baseline F2.js unit testing powered by Jasmine (more to come!)
-
-**Released February 1, 2013**
-
-## F2 1.1
-
-* This release is being tracked in [pull request #36](https://github.com/OpenF2/F2/issues/36)
-* Merging previously separate Specification and F2.js versions into simultaneous releases
-* Support for AMD module loading, [#25](https://github.com/OpenF2/F2/issues/25)
-* More unit tests for F2.js, following [#23](https://github.com/OpenF2/F2/issues/23)
-* Typos and other minor changes
-* Bug fixes
-
-**Released March 7, 2013**
+============
 
 ## F2 1.2
 
@@ -43,6 +14,7 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 * Add source maps for F2.js, [#28](https://github.com/OpenF2/F2/issues/28)
 * Evaluate [LightningJS](http://lightningjs.com/), [Caja](http://code.google.com/p/google-caja/), [AdSafe](http://www.adsafe.org), [dojox.secure](http://dojotoolkit.org/reference-guide/1.8/dojox/secure.html) or similar for an added security layer for containers and apps through F2.js
 * Evaluate and design security model for passing Context, including targeted messaging to and from apps (targeting 1.3 release)
+* Evaluate container and app asset dependency management via [AMD](http://requirejs.org/docs/whyamd.html) and/or [has.js](https://github.com/phiggins42/has.js)
 * Implement structured Context message protocol based on [FIX](http://fixprotocol.org) or [OFX](http://www.ofx.net/). We are currently planning on implementing FIX.
 * Registry, Registry API suite, and Developer Center BETA
 
@@ -62,6 +34,7 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 * Update Context message structure spec (and code samples) to use FIX Protocol. 
 * Add some of the most common FIX field types to the Docs and F2.js constants.
 * Refactor F2.js per [#29](https://github.com/OpenF2/F2/issues/29) for broader AMD support. F2.js will leverage a compression technique similar to the RequireJS Optimizer rather than use an internal AMD loader.
+* Implement container and app asset dependency management via [AMD](http://requirejs.org/docs/whyamd.html) and/or [has.js](https://github.com/phiggins42/has.js)
 * Remove jQuery dependency in F2.js making library capable of running alongside frameworks such as jQuery, Dojo, ExtJS, PrototypeJS, etc. without any additional overhead. Tracking in [#39](https://github.com/OpenF2/F2/issues/39).
 * Remove Twitter Bootstrap _JavaScript_ dependency from F2.js.
 * Move [F2.UI.Modals](http://docs.openf2.org/sdk/classes/F2.UI.Modals.html) to a F2.js plugin (per the previous item).
