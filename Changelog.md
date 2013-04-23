@@ -1,5 +1,6 @@
 ## F2 1.1.2
 Released April 8, 2013
+
 * [#37](https://github.com/OpenF2/F2/issues/37) - Add CSS namespacing rules to spec for Container Developers
 * [#43](https://github.com/OpenF2/F2/issues/43) - Investigate adding Continuous Integration
 * [#44](https://github.com/OpenF2/F2/issues/44) - Inlines not evaled if a script is not included
@@ -9,11 +10,15 @@ Released April 8, 2013
 * [#55](https://github.com/OpenF2/F2/issues/55) - Can't pass single AppManifest into F2.registerApps
 * [#64](https://github.com/OpenF2/F2/issues/64) - Create tag for all stable releases when they are phased out.
 
+For full details and the commit history, review [pull request #65](https://github.com/OpenF2/F2/pull/65) and all Issues associated with the [1.1.2 milestone](https://github.com/OpenF2/F2/issues?milestone=9&state=closed).
+
 ## F2 1.1.1
 
 Released March 18, 2013
 * [#51](https://github.com/OpenF2/F2/issues/51) - Version number broken in 1.1
 * [#52](https://github.com/OpenF2/F2/issues/52) - Bootstrap modals not minified
+
+For full details and the commit history, review [pull request #56](https://github.com/OpenF2/F2/pull/56) and all Issues associated with the [1.1.1 milestone](https://github.com/OpenF2/F2/issues?milestone=12&state=closed).
 
 ## F2 1.1
 
@@ -25,7 +30,7 @@ Released March 7, 2013
 * Typos and other minor changes
 * Bug fixes
 
-For full details and the commit history, review [pull request #36](https://github.com/OpenF2/F2/pull/36) and [all Issues associated with the 1.1 milestone](https://github.com/OpenF2/F2/issues?milestone=6&state=closed).
+For full details and the commit history, review [pull request #36](https://github.com/OpenF2/F2/pull/36) and all Issues associated with the [1.1 milestone](https://github.com/OpenF2/F2/issues?milestone=6&state=closed).
 
 ## Previous Releases
 
