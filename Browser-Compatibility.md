@@ -16,7 +16,7 @@ The following browser versions are supported by the latest release of F2.js:
 
 &#10004; [Apple Safari](http://www.apple.com/safari/) **5+**
 
-For Twitter Bootstrap JS and CSS browser support, [browse to their wiki](https://github.com/twitter/bootstrap/wiki/Browser-Compatibility).
+For [Bootstrap](http://getbootstrap.com) JS and CSS browser support, [browse to their wiki](https://github.com/twitter/bootstrap/wiki/Browser-Compatibility).
 
 ## Issues
 
