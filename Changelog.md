@@ -5,18 +5,20 @@ F2 1.2 is a major release and includes numerous feature enhancements, roadmap it
 
 **F2**:
 
-* Added source map support for F2.js, #28, #76
-* F2.js is now JSHinted, #74, #78
-* Added completely new properties in `F2.init()` for [overriding the `AppManifest` request process](http://docs.openf2.org/container-development.html#container-config) in F2.js. This notable addition allows Container Developers to use `HTTP POST` and to manipulate the `XMLHTTPRequest` object (for example, adding custom HTTP headers). #59, #90
-* Added support for [using preloaded apps](http://docs.openf2.org/container-development.html#app-integration) in the Container Developers' toolkit. Incorporating apps which have been pre-loaded or are otherwise already on the container when it loads is an alternative method to integrating F2 apps. This method is useful when the container is being constructed on the server-side (at run-time or on a schedule) and F2 functionality is desired. #68, #88, #93, #97
-* Introduced [`F2.AppHandlers`](http://docs.openf2.org/container-development.html#apphandlers-for-app-layout) functionality which provides Container Developers a higher level of control over configuring app rendering and interaction. #4, #38, #85, #66, #97, #104, #105, #107
+* F2 is now licensed under the Apache License 2.0 (previously MIT). 
+	* Why? Primarily, the Apache v2.0 license is a more robust and detailed license. It is an industry-wide accepted standard license which encourages collaboration amongst the software developer community. Unlike the MIT license, the Apache license provides that contributions to the licensed work, if accepted, are made with the express understanding that they will become part of the original, licensed work. Simply said, this is great news for F2 and the F2 community as the Apache license affords more protections around centralized and contributed open source code. 
+* Added source map support for F2.js, [#28](https://github.com/OpenF2/F2/issues/28), [#76](https://github.com/OpenF2/F2/issues/76)
+* F2.js is now JSHinted, [#74](https://github.com/OpenF2/F2/issues/74), [#78](https://github.com/OpenF2/F2/issues/78)
+* Added completely new properties in `F2.init()` for [overriding the `AppManifest` request process](http://docs.openf2.org/container-development.html#container-config) in F2.js. This notable addition allows Container Developers to use `HTTP POST` and to manipulate the `XMLHTTPRequest` object (for example, adding custom HTTP headers). [#59](https://github.com/OpenF2/F2/issues/59), [#90](https://github.com/OpenF2/F2/issues/90)
+* Added support for [using preloaded apps](http://docs.openf2.org/container-development.html#app-integration) in the Container Developers' toolkit. Incorporating apps which have been pre-loaded or are otherwise already on the container when it loads is an alternative method to integrating F2 apps. This method is useful when the container is being constructed on the server-side (at run-time or on a schedule) and F2 functionality is desired. [#68](https://github.com/OpenF2/F2/issues/69), [#88](https://github.com/OpenF2/F2/issues/88), [#93](https://github.com/OpenF2/F2/issues/93), [#97](https://github.com/OpenF2/F2/issues/97)
+* Introduced [`F2.AppHandlers`](http://docs.openf2.org/container-development.html#apphandlers-for-app-layout) functionality which provides Container Developers a higher level of control over configuring app rendering and interaction. [#4](https://github.com/OpenF2/F2/issues/4), [#38](https://github.com/OpenF2/F2/issues/38), [#85](https://github.com/OpenF2/F2/issues/85), [#66](https://github.com/OpenF2/F2/issues/660), [#97](https://github.com/OpenF2/F2/issues/97), [#104](https://github.com/OpenF2/F2/issues/104), [#105](https://github.com/OpenF2/F2/issues/105), [#107](https://github.com/OpenF2/F2/issues/107)
 * Added [new downloadable archive for examples](http://docs.openf2.org/F2-examples.zip)
 * Upgrade notes were added to the [F2.js SDK](http://docs.openf2.org/f2js-sdk.html) page in the Docs.
 
 **Examples**:
 
 * Upgraded all F2 examples to use `F2.AppHandlers`
-* Added dynamic rows in example container, #20, #82
+* Added dynamic rows in example container, [#20](https://github.com/OpenF2/F2/issues/20), [#82](https://github.com/OpenF2/F2/issues/82)
 * Various example app updates
 * Upgraded examples to [Bootstrap 2.3.1](https://github.com/twitter/bootstrap/tree/v2.3.1)
 
@@ -31,11 +33,11 @@ F2 1.2 is a major release and includes numerous feature enhancements, roadmap it
 **Misc**:
 
 * Bug Fixes
-* #71
-* #77
-* #79
-* #80
-* #81
+* [#71](https://github.com/OpenF2/F2/issues/71)
+* [#77](https://github.com/OpenF2/F2/issues/77)
+* [#79](https://github.com/OpenF2/F2/issues/79)
+* [#80](https://github.com/OpenF2/F2/issues/80)
+* [#81](https://github.com/OpenF2/F2/issues/81)
 * The _createAppInstance function does not behave the same as it does in 1.1.  In 1.1 it created the instance like `new F2.Apps[appId](appConfig, appContent, appRoot);`.  In 1.2, it is no longer passing the `appContent` but instead the html for the app: `new F2.Apps[appId](appConfig, appHtml, appRoot)`.  This was made backwards compatible with 1.1.
 
 For full details and the commit history, review [pull request #69](https://github.com/OpenF2/F2/pull/69) and all Issues associated with the [1.2 milestone](https://github.com/OpenF2/F2/issues?milestone=13&state=closed).
