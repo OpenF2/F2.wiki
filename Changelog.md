@@ -5,7 +5,7 @@ F2 1.2 is a major release and includes numerous feature enhancements, roadmap it
 
 **F2**:
 
-* F2 is now licensed under the Apache License 2.0 (previously MIT). 
+* F2 is [now licensed under the Apache License 2.0](https://github.com/OpenF2/F2#copyright-and-license) (previously MIT). 
 	* Why? Primarily, the Apache v2.0 license is a more robust and detailed license. It is an industry-wide accepted standard license which encourages collaboration amongst the software developer community. Unlike the MIT license, the Apache license provides that contributions to the licensed work, if accepted, are made with the express understanding that they will become part of the original, licensed work. Simply said, this is great news for F2 and the F2 community as the Apache license affords more protections around centralized and contributed open source code. 
 * Added source map support for F2.js, [#28](https://github.com/OpenF2/F2/issues/28), [#76](https://github.com/OpenF2/F2/issues/76)
 * F2.js is now JSHinted, [#74](https://github.com/OpenF2/F2/issues/74), [#78](https://github.com/OpenF2/F2/issues/78)
