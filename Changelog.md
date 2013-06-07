@@ -1,3 +1,45 @@
+## F2 1.2
+Released June 7, 2013
+
+F2 1.2 is a major release and includes numerous feature enhancements, roadmap items, a simpler toolkit for contributing developers, and bug fixes. For full details and the commit history, review [#69](https://github.com/OpenF2/F2/pull/69). 
+
+**F2**:
+
+* Added source map support for F2.js, #28, #76
+* F2.js is now JSHinted, #74, #78
+* Added completely new properties in `F2.init()` for [overriding the `AppManifest` request process](http://docs.openf2.org/container-development.html#container-config) in F2.js. This notable addition allows Container Developers to use `HTTP POST` and to manipulate the `XMLHTTPRequest` object (for example, adding custom HTTP headers). #59, #90
+* Added support for [using preloaded apps](http://docs.openf2.org/container-development.html#app-integration) in the Container Developers' toolkit. Incorporating apps which have been pre-loaded or are otherwise already on the container when it loads is an alternative method to integrating F2 apps. This method is useful when the container is being constructed on the server-side (at run-time or on a schedule) and F2 functionality is desired. #68, #88, #93, #97
+* Introduced [`F2.AppHandlers`](http://docs.openf2.org/container-development.html#apphandlers-for-app-layout) functionality which provides Container Developers a higher level of control over configuring app rendering and interaction. #4, #38, #85, #66, #97, #104, #105, #107
+* Added [new downloadable archive for examples](http://docs.openf2.org/F2-examples.zip)
+* Upgrade notes were added to the [F2.js SDK](http://docs.openf2.org/f2js-sdk.html) page in the Docs.
+
+**Examples**:
+
+* Upgraded all F2 examples to use `F2.AppHandlers`
+* Added dynamic rows in example container, #20, #82
+* Various example app updates
+* Upgraded examples to [Bootstrap 2.3.1](https://github.com/twitter/bootstrap/tree/v2.3.1)
+
+**Toolkit**:
+
+* We've significantly upgraded the project build scripts and in the process enhanced the toolkit available to contributing developers. The F2 project now uses `Grunt`, `JSHint`, and a streamlined `npm` installer based on the [package.json](https://github.com/OpenF2/F2/blob/master/package.json).
+* The suite of unit tests was increased by from 22 specs to almost 90.
+* Expanded continuous integration testing supported by [Travis-CI](https://travis-ci.org/).
+* The Jasmine-powered unit test scripts now include a Node Express server for more robust specs.
+* Updated readme documents and other contributor documentation.
+
+**Misc**:
+
+* Bug Fixes
+* #71
+* #77
+* #79
+* #80
+* #81
+* The _createAppInstance function does not behave the same as it does in 1.1.  In 1.1 it created the instance like `new F2.Apps[appId](appConfig, appContent, appRoot);`.  In 1.2, it is no longer passing the `appContent` but instead the html for the app: `new F2.Apps[appId](appConfig, appHtml, appRoot)`.  This was made backwards compatible with 1.1.
+
+For full details and the commit history, review [pull request #69](https://github.com/OpenF2/F2/pull/69) and all Issues associated with the [1.2 milestone](https://github.com/OpenF2/F2/issues?milestone=13&state=closed).
+
 ## F2 1.1.2
 Released April 8, 2013
 
