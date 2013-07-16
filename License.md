@@ -1,4 +1,5 @@
-F2 is released under the Apache License, Version 2.0. The F2 documentation (spec) is licensed under [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/).
+F2 is released under the Apache License, Version 2.0. 
+The F2 documentation (spec) is licensed under [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/).
 
 For more information, browse to the [readme](https://github.com/OpenF2/F2/blob/master/README.md#copyright-and-license).
 

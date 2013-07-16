@@ -1,5 +1,3 @@
-# F2 Roadmap
-
 We have assembled this roadmap largely based on feedback we've received from the F2 community. There are many components of the framework under constant development and, as a result, this roadmap is far from set-in-stone. 
 
 If you have anything you'd like to see added, removed or simply moved from one release to another, [let us know](#contributions-to-the-roadmap) and we'll discuss it. For the F2 release history, [review the changelog](https://github.com/OpenF2/F2/wiki/Changelog).

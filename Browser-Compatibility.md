@@ -1,5 +1,3 @@
-# F2.js Browser Compatibility
-
 While developing [F2.js](http://docs.openf2.org/f2js-sdk.html), it's an important goal of ours to ensure browser compatibility across the major (and minor) browsers.  Of course, creating&mdash;and iterating on&mdash;a complex and modern web integration framework means taking a forward-thinking approach.
 
 ## Browser Support
