@@ -1,3 +1,27 @@
+## F2 1.2.1
+Released August 8, 2013
+
+ * Added 4 new custom F2.js packages which omit various third party libraries depending on need: 
+     * `F2.no-easyXDM.js`
+     * `f2.no-jquery-or-bootstrap.js`
+     * `f2.no-bootstrap.js`
+     * `f2.basic.js`
+ * Added [F2.js docs](http://docs.openf2.org/f2js-sdk.html) for new packages
+ * Examples zip file Grunt task fixed (previously created a 444kb archive with zero contents on PC)
+ * Changed the [upgrading notes](http://docs.openf2.org/f2js-sdk.html#upgrading)
+ * Closed [#103](https://github.com/OpenF2/F2/issues/103)
+ * Added section to Docs discussing how each `AppID` gets lowercased by F2
+ * Closed [#101](https://github.com/OpenF2/F2/issues/101) which introduced `createStyleSheet` usage
+ * Deleted `F2.js` in the repo root, added `F2-latest.js`
+ * Added JS comment banner to first line of combined `F2.js` files showing version and date
+ * Fixed missing banner comment and license for `EventEmitter`
+ * Replaced the full Bootstrap javascript library with only `bootstrap-modal.js` in the example containers.
+ * Fixed [#110](https://github.com/OpenF2/F2/issues/110)
+ * Readme updates
+ * Other minor documentation updates, fixes
+
+For full details and the commit history, review [pull request #109](https://github.com/OpenF2/F2/pull/109) and all Issues associated with the [1.2.1 milestone](https://github.com/OpenF2/F2/issues?milestone=14&state=closed).
+
 ## F2 1.2
 Released June 7, 2013
 

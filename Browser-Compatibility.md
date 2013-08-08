@@ -4,7 +4,7 @@ While developing [F2.js](http://docs.openf2.org/f2js-sdk.html), it's an importan
 
 The following browser versions are supported by the latest release of F2.js:
 
-&#10004; [Google Chrome](https://www.google.com/intl/en/chrome/browser/) **10+**
+&#10004; [Google Chrome](https://www.google.com/intl/en/chrome/browser/) **25+**
 
 &#10004; [Microsoft Internet Explorer](http://windows.microsoft.com/en-US/internet-explorer/download-ie) **8+**
 
@@ -14,7 +14,9 @@ The following browser versions are supported by the latest release of F2.js:
 
 &#10004; [Apple Safari](http://www.apple.com/safari/) **5+**
 
-For [Bootstrap](http://getbootstrap.com) JS and CSS browser support, [browse to their wiki](https://github.com/twitter/bootstrap/wiki/Browser-Compatibility).
+For [Bootstrap](http://getbootstrap.com) JS and CSS browser support, [browse to their Getting Started](http://twbs.github.io/bootstrap/getting-started/#browsers) section.
+
+Unofficially, F2.js is known to function as expected in IE7 and we have been fixing issues as they are reported (e.g., see [#101](https://github.com/OpenF2/F2/issues/101)).
 
 ## Issues
 
