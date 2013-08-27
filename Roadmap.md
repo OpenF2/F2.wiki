@@ -65,7 +65,7 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
 ============
 
-# Contributions to the Roadmap
+## Contributions to the Roadmap
 
 This roadmap is very much a work in progress. Most of the items detailed within each release are a result of direct feedback from F2 adopters, and we'd like to keep it that way where possible.
 
