@@ -16,10 +16,11 @@ Google has done a tremendous job presenting a style guide we all can adopt (with
 
 ## JavaScript Style Guide
 
-Like their HTML/CSS guide, [Google's JavaScript Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) is excellent. There are two minor exceptions:
+Like their HTML/CSS guide, [Google's JavaScript Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml) is excellent. There are a couple of minor exceptions:
 
 * For jQuery, we name all jQuery variables with a leading `$`. This notation informs developers that a variable is a jQuery object.
 * Tab indention should be used instead of spaces.
+* Leading underscores (`_`) should be used to indicate private or protected methods. (Google [calls for _trailing_ underscores](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml#Visibility__private_and_protected_fields_)).
 
 ## Tabs vs. Spaces
 
