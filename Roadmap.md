@@ -6,34 +6,35 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
 ============
 
-## F2 1.2.2
+## F2 1.3
 
 * Replace internal App Manifest script loader to use `document.createElement('script')` instead of `jQuery.ajax`
-* See [pull request #120](https://github.com/OpenF2/F2/issues/120) or the 1.2.2-wip branch
+* See [pull request #130](https://github.com/OpenF2/F2/issues/130) or the 1.3-wip branch
 
-## F2 1.2.3
+## F2 1.4
 
 * Introduce RequireJS plugin
+* Add support for providing custom stylesheet and script loaders
 * Update [third party dependencies](http://docs.openf2.org/f2js-sdk.html#third-party-libraries) to their respective latest versions, [#106](https://github.com/OpenF2/F2/issues/106)
 
-## F2 1.2.4
+## F2 1.5
 
 * Expand support for F2 data apps
 * Publish Context message translators (F2 plugin and additions to spec)
 
-## F2 1.2.5
+## F2 1.5a
 
 * Using an experimental namespace (such as `F2X`):
     * Evaluate [LightningJS](http://lightningjs.com/), [Caja](http://code.google.com/p/google-caja/), [AdSafe](http://www.adsafe.org), [dojox.secure](http://dojotoolkit.org/reference-guide/1.8/dojox/secure.html) or similar for an added security layer for containers and apps through F2.js
     * Evaluate and design security model for passing Context, including targeted messaging to and from apps (beta leading up to a targeted 1.3 release) 
 
-## F2 1.2.6
+## F2 1.5a1
 
 * Using an experimental namespace (such as `F2X`):
     * Evaluate structured Context message protocol based on [FIX](http://fixprotocol.org), [OFX](http://www.ofx.net/) or similar. FIX is a leading candidate.
     * Update Context message translators for FIX or similar support
 
-## F2 1.3
+## F2 1.6
 
 * Registry schemas, Registry API suite, Developer Center out of BETA
 * Add F2.js APIs for Registry web services for dynamic app integration for Container Developers
@@ -42,12 +43,12 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 * To simplify developing with FIX or similar, add the most common field types to the Docs and F2.js constants.
 * Remove Twitter Bootstrap _JavaScript_ dependency from F2.js and move [F2.UI.Modals](http://docs.openf2.org/sdk/classes/F2.UI.Modals.html) to a F2.js plugin.
 
-## F2 1.3.1
+## F2 1.6a
 
 * Using an experimental namespace (such as `F2X`) or within a fork:
     * Evaluate container and app asset dependency management via [AMD](http://requirejs.org/docs/whyamd.html) and/or [has.js](https://github.com/phiggins42/has.js). See [#29](https://github.com/OpenF2/F2/issues/29). _This is likely to introduce compatibility issues and therefore would require a full version bump (to 2.0)._
 
-## F2 1.4
+## F2 1.7
 
 * Add support for authentication protocols such as OAuth, OpenID or SAML. Note: This will not include _how_ to authenticate but rather define requirements. For example, if you wanted to use the [SAML](http://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) protocol, the F2 specification will outline what steps you’d need to take to ensure your F2-enabled solution work with SAML.
 * Expand, clarify and define boundaries and responsibilities for container & app entitlements. This means identifying who is responsible for entitling what and where at what level.
