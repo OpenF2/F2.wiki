@@ -1,3 +1,19 @@
+## F2 1.3.0
+Released September 16, 2013
+
+- Fixed [#11](https://github.com/OpenF2/F2/issues/11) by replacing `jQuery.ajax` with `document.createElement('script')` 
+- Updated the example containers when using IE
+- Fixed [#35](https://github.com/OpenF2/F2/issues/35) with a new Grunt task
+- Added a `grunt packages` task for compiling the [F2 packages](http://docs.openf2.org/f2js-sdk.html#packages) with a single command
+- Fixed [#122](https://github.com/OpenF2/F2/issues/122) 
+- Added `debugMode` option to `F2.ContainerConfig` enabling some additional logging
+- Updated the `F2.log` API per [#123](https://github.com/OpenF2/F2/issues/123) while we continue to evaluate suggestions in [#91](https://github.com/OpenF2/F2/issues/91)
+- Removed the duplicate `readme` content on the SDK docs landing page, replaced it with a redirect to the [F2 class](http://docs.openf2.org/sdk/classes/F2.html).
+- Fixed [#131](https://github.com/OpenF2/F2/issues/131)
+- Fixed [#133](https://github.com/OpenF2/F2/issues/133) 
+- Fixed an issue where the example container's apps weren't revealing their menus
+- Upgraded example container Bootstrap, jQuery and jQuery UI libraries
+
 ## F2 1.2.1
 Released August 8, 2013
 
