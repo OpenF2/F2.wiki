@@ -6,11 +6,6 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
 ============
 
-## F2 1.3
-
-* Replace internal App Manifest script loader to use `document.createElement('script')` instead of `jQuery.ajax`
-* See [pull request #130](https://github.com/OpenF2/F2/issues/130) or the 1.3-wip branch
-
 ## F2 1.4
 
 * Introduce RequireJS plugin
