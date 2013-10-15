@@ -1,7 +1,7 @@
 ## F2 1.3.1
 Released October 15, 2013
 
-- Fixed [#108](https://github.com/OpenF2/F2/issues/108) (via #140) "Framework needs to inform container when app js fails to load"
+- Fixed [#108](https://github.com/OpenF2/F2/issues/108) (via [#140](https://github.com/OpenF2/F2/issues/140)) "Framework needs to inform container when app js fails to load"
 - Rewrote [readme](https://github.com/OpenF2/F2#readme)
 - Rewrote [contribution guidelines](https://github.com/OpenF2/F2/blob/1.3.1-wip/CONTRIBUTING.md)
 - Added [documentation](http://docs.openf2.org/container-development.html#batch-requesting-apps) for `AppConfig.enableBatchRequests`
