@@ -1,3 +1,8 @@
+## F2 1.3.2
+Released November 18, 2013
+- Fixed [#143](https://github.com/OpenF2/F2/issues/143) - F2.log reports '{{sdk.version}}'
+- Fixed [#145](https://github.com/OpenF2/F2/issues/145) - IE10 resolves scripts before they're loaded
+
 ## F2 1.3.1
 Released October 15, 2013
 
