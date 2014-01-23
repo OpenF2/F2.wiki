@@ -13,6 +13,7 @@ more information, or follow us on Twitter [@OpenF2](https://twitter.com/OpenF2) 
 
 ## Resources
 
+* [StackOverflow Questions Tagged "F2"](http://stackoverflow.com/questions/tagged/F2)
 * [F2 Google Group](https://groups.google.com/forum/#!forum/OpenF2)
 * [F2 Coding Standards](https://github.com/OpenF2/F2/wiki/Coding-Standards)
 * [F2 Plugins](http://docs.openf2.org/extending-f2.html)
