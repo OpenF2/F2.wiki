@@ -10,7 +10,8 @@ This page has been setup to track some initial thoughts and ideas for F2 version
 
 We hope to list some of the pros/cons within this wiki page. As we get closer we will start a branch and associated Pull Request to track the changes required for v2.
 
-Table of Contents
+## Table of Contents
+
 * [Structures](F2.js-Version-2#structures)
 * [API Changes](F2.js-Version-2#api)
 * [Spec](F2.js-Version-2#spec)
