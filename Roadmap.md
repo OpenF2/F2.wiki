@@ -10,7 +10,7 @@ Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
 We've setup a page to track some of the initial thoughts and ideas for F2 version 2. This is in *DRAFT* form right now and contributions, questions, thoughts are welcome. The creation of this wiki page does not imply F2 versions 1.3+ are being abandoned. 
 
-Go to [F2.js Version 2](https://github.com/OpenF2/F2/wiki/F2.js-Version-2).
+Go to [F2 Version 2](https://github.com/OpenF2/F2/wiki/F2-Version-2).
 
 ***
 
