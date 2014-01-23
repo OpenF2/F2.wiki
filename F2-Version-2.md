@@ -92,7 +92,7 @@ It is proposed that we flatten the API and put more methods on the root F2 objec
 
 ### Plugins
 
-The issue of plugins was originally brought up in [#121](https://github.com/OpenF2/F2/issues/121). How to develop and use plugins should be fully fleshed out in v2.
+The issue of plugins and extending F2 was originally brought up in [#121](https://github.com/OpenF2/F2/issues/121). How to develop and use plugins should be fully fleshed out in v2.
 
 ```javascript
 // need code examples
