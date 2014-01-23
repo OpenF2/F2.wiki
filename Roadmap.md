@@ -4,7 +4,7 @@ If you have anything you'd like to see added, removed or simply moved from one r
 
 Follow us on Twitter [@OpenF2](https://twitter.com/OpenF2).
 
-============
+***
 
 ## F2 v2 Discussion
 
@@ -12,7 +12,7 @@ We've setup a page to track some of the initial thoughts and ideas for F2 versio
 
 Go to [F2.js Version 2](https://github.com/OpenF2/F2/wiki/F2.js-Version-2).
 
-============
+***
 
 ## F2 1.4
 
