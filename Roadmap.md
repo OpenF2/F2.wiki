@@ -17,7 +17,7 @@ Go to [F2 Version 2](https://github.com/OpenF2/F2/wiki/F2-Version-2).
 ## F2 1.4
 
 * Introduce RequireJS plugin
-* Add support for providing custom stylesheet and script loaders
+* Add support for overriding F2 with custom stylesheet and script loaders in `F2.init()`
 * Update [third party dependencies](http://docs.openf2.org/f2js-sdk.html#third-party-libraries) to their respective latest versions, [#106](https://github.com/OpenF2/F2/issues/106)
 
 ## F2 1.5
