@@ -10,6 +10,9 @@ This page has been setup to track some initial thoughts and ideas for F2 version
 
 We hope to list some of the pros/cons within this wiki page. As we get closer we will start a branch and associated Pull Request to track the changes required for v2.
 
+## Issues
+
+[Browse the 2.0 Milestone](https://github.com/OpenF2/F2/issues?milestone=19&state=open) for active discussions within Issues.
 ## Table of Contents
 
 * [Structures](F2.js-Version-2#structures)
