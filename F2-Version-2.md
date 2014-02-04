@@ -15,9 +15,9 @@ We hope to list some of the pros/cons within this wiki page. As we get closer we
 [Browse the 2.0 Milestone](https://github.com/OpenF2/F2/issues?milestone=19&state=open) for active discussions within Issues.
 ## Table of Contents
 
-* [Structures](F2.js-Version-2#structures)
-* [API Changes](F2.js-Version-2#api)
-* [Spec](F2.js-Version-2#spec)
+* [Structures](F2-Version-2#structures)
+* [API Changes](F2-Version-2#api)
+* [Spec](F2-Version-2#spec)
 
 
 ## Structures
