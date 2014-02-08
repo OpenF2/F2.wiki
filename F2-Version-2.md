@@ -95,7 +95,15 @@ It is proposed that we flatten the API and put more methods on the root F2 objec
 
 ### Plugins
 
-The issue of plugins and extending F2 was originally brought up in [#121](https://github.com/OpenF2/F2/issues/121). How to develop and use plugins should be fully fleshed out in v2.
+The issue of plugins and extending F2 was originally brought up in [#121](https://github.com/OpenF2/F2/issues/121). How to develop and use plugins should be fully fleshed out in v2. The requirements for plugins (as pulled from [#121](https://github.com/OpenF2/F2/issues/121)) are:
+
+* Should be compatible with AMD
+* Allow namespacing onto the F2 object
+* Allow key components/internals of F2 to be swapped out
+* Check version compatibility
+* Allow multiple versions (without conflicts)
+* Allow multiple instances of F2 so that apps and containers can have their own plugins without effecting each other.  _There was a [concern](https://github.com/OpenF2/F2/issues/150#issuecomment-33168468) about memory usage in a pattern that provided multiple instances of F2, though._
+* Must be unit tested
 
 ```javascript
 // need code examples
