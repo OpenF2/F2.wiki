@@ -1,3 +1,11 @@
+## F2 1.3.3
+Released April 7, 2014
+- Added an option to overload the default F2 dependency loader - [#154](https://github.com/OpenF2/F2/issues/154)
+- Updated F2 spec with [documentation and examples](https://github.com/OpenF2/F2/blob/ContainerConfigUpdates/docs/src/container-development.md#override-the-request-for-app-dependencies) for overriding dependency loader
+- Added version 2 notice & links to GitHub project on F2 docs
+- A couple of devDependencies updated
+- Added more robust cross-domain unit testing with Heroku instance
+
 ## F2 1.3.2
 Released November 18, 2013
 - Fixed [#143](https://github.com/OpenF2/F2/issues/143) - F2.log reports '{{sdk.version}}'
