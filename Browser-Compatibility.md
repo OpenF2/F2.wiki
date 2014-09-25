@@ -14,7 +14,7 @@ The following browser versions are supported by the latest release of F2.js:
 
 &#10004; [Apple Safari](http://www.apple.com/safari/) **5+**
 
-For [Bootstrap](http://getbootstrap.com) JS and CSS browser support, [browse to their Getting Started](http://twbs.github.io/bootstrap/getting-started/#browsers) section.
+For [Bootstrap](http://getbootstrap.com) JS and CSS browser support, [browse to their Getting Started](http://getbootstrap.com/getting-started/#support) section.
 
 Unofficially, F2.js is known to function as expected in IE7 and we have been fixing issues as they are reported (e.g., see [#101](https://github.com/OpenF2/F2/issues/101)).
 
