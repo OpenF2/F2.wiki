@@ -51,6 +51,4 @@ Goal to release in 2015. See [milestone 1.5.0](https://github.com/OpenF2/F2/mile
 
 ## Contributions to the Roadmap
 
-This roadmap is very much a work in progress. Most of the items detailed within each release are a result of direct feedback from F2 adopters, and we'd like to keep it that way where possible.
-
 Contributions or suggested modifications to this roadmap can be made by [submitting an Issue](https://github.com/OpenF2/F2/issues/new) here on GitHub or by emailing [info@openf2.org](mailto:info@openf2.org).
