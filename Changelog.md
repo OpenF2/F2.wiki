@@ -1,17 +1,44 @@
+## F2 1.4.0
+
+Released April 2, 2015
+
+This is high-level, for specific detail review the [1.4.0 milestone](https://github.com/OpenF2/F2/issues?q=milestone%3A1.4.0) and PR [#142](https://github.com/OpenF2/F2/issues/142).
+
+- Review and update all 3rd party libs used in F2.js - [#106](https://github.com/OpenF2/F2/issues/106)
+- Update Bootstrap dependencies to include v3.0 support
+- Update example Containers to use Bootstrap 3 - [#189](https://github.com/OpenF2/F2/issues/189)
+- Update [iOS Container (demo app)](http://openf2.github.io/iOS-Container/) to use Bootstrap 3
+- Update copyright(s) and licenses for 2015
+- Add "App Placeholders" - [#169](https://github.com/OpenF2/F2/issues/169)
+- Updated App script & style dependencies once loader so files are loaded once - [#201](https://github.com/OpenF2/F2/issues/201)
+- App scripts can execute out of order in IE8 & 9 - [#171](https://github.com/OpenF2/F2/issues/171)
+- Fixed [issues specific](https://github.com/OpenF2/F2/issues/182#issuecomment-62041816) to IE 8 - [#182](https://github.com/OpenF2/F2/issues/182)
+- Add i18n support in F2 - [#111](https://github.com/OpenF2/F2/issues/111), [#193](https://github.com/OpenF2/F2/issues/193)
+- F2 script error when using with jQuery in no conflict mode - [#232](https://github.com/OpenF2/F2/issues/232)
+- Completely overhaul and redesign docs - [#195](https://github.com/OpenF2/F2/issues/195)
+- Updated readme and contributing guidelines
+- Extra dose of magic pixie dust applied for performance enhancements and miscellaneous bug squashing
+- Added new unit tests
+
 ## F2 1.3.3
+
 Released April 7, 2014
-- Added an option to overload the default F2 dependency loader - #154
+
+- Added an option to overload the default F2 dependency loader - [#154](https://github.com/OpenF2/F2/issues/154)
 - Updated F2 spec with [documentation and examples](http://docs.openf2.org/container-development.html#override-the-request-for-app-dependencies) for overriding dependency loader
 - Added version 2 notice & links to GitHub project on F2 docs
 - A couple of devDependencies updated
 - Added more robust cross-domain unit testing with Heroku instance
 
 ## F2 1.3.2
+
 Released November 18, 2013
-- Fixed [#143](https://github.com/OpenF2/F2/issues/143) - F2.log reports '{{sdk.version}}'
+
+- Fixed [#143](https://github.com/OpenF2/F2/issues/143) - F2.log reports `{{sdk.version}}`
 - Fixed [#145](https://github.com/OpenF2/F2/issues/145) - IE10 resolves scripts before they're loaded
 
 ## F2 1.3.1
+
 Released October 15, 2013
 
 - Fixed [#108](https://github.com/OpenF2/F2/issues/108) (via [#140](https://github.com/OpenF2/F2/issues/140)) "Framework needs to inform container when app js fails to load"
@@ -22,6 +49,7 @@ Released October 15, 2013
 - Added note to [docs](http://docs.openf2.org/container-development.html#about-bootstrap-3) on continued usage of [TwBS 2.3.2](http://getbootstrap.com/2.3.2/) (F2 has not upgraded to v3)
 
 ## F2 1.3.0
+
 Released September 16, 2013
 
 - Fixed [#11](https://github.com/OpenF2/F2/issues/11) by replacing `jQuery.ajax` with `document.createElement('script')` 
@@ -38,6 +66,7 @@ Released September 16, 2013
 - Upgraded example container Bootstrap, jQuery and jQuery UI libraries
 
 ## F2 1.2.1
+
 Released August 8, 2013
 
  * Added 4 new custom F2.js packages which omit various third party libraries depending on need: 
@@ -62,6 +91,7 @@ Released August 8, 2013
 For full details and the commit history, review [pull request #109](https://github.com/OpenF2/F2/pull/109) and all Issues associated with the [1.2.1 milestone](https://github.com/OpenF2/F2/issues?milestone=14&state=closed).
 
 ## F2 1.2
+
 Released June 7, 2013
 
 F2 1.2 is a major release and includes numerous feature enhancements, roadmap items, a simpler toolkit for contributing developers, and bug fixes. For full details and the commit history, review [#69](https://github.com/OpenF2/F2/pull/69). 
@@ -106,6 +136,7 @@ F2 1.2 is a major release and includes numerous feature enhancements, roadmap it
 For full details and the commit history, review [pull request #69](https://github.com/OpenF2/F2/pull/69) and all Issues associated with the [1.2 milestone](https://github.com/OpenF2/F2/issues?milestone=13&state=closed).
 
 ## F2 1.1.2
+
 Released April 8, 2013
 
 * [#37](https://github.com/OpenF2/F2/issues/37) - Add CSS namespacing rules to spec for Container Developers
@@ -122,6 +153,7 @@ For full details and the commit history, review [pull request #65](https://githu
 ## F2 1.1.1
 
 Released March 18, 2013
+
 * [#51](https://github.com/OpenF2/F2/issues/51) - Version number broken in 1.1
 * [#52](https://github.com/OpenF2/F2/issues/52) - Bootstrap modals not minified
 
