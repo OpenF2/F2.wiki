@@ -1,6 +1,6 @@
 ## F2 1.3.3
 Released April 7, 2014
-- Added an option to overload the default F2 dependency loader - [#154](https://github.com/OpenF2/F2/issues/154)
+- Added an option to overload the default F2 dependency loader - #154
 - Updated F2 spec with [documentation and examples](http://docs.openf2.org/container-development.html#override-the-request-for-app-dependencies) for overriding dependency loader
 - Added version 2 notice & links to GitHub project on F2 docs
 - A couple of devDependencies updated
